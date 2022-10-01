@@ -6,17 +6,17 @@ This wiki contains some logbook work for CW2a and module information like markin
 
 * [CW1 Mark Scheme](#)
 * [CW2 Mark Scheme](#)
-* [CW2a Log Book Mark Scheme](#)
+* [CW2a Logbook Mark Scheme](#)
 
-## [Log Books] Assessment CW2a ASP.NET Core 6.0 Log Books
+## [Logbooks] Assessment CW2a ASP.NET Core 6.0 Log Books
 
-* [Arbaaz Log Book 1](#)
-* [Arbaaz Log Book 2](#)
-* [Arbaaz Log Book 3](#)
-* [Arbaaz Log Book 4](#)
-* [Arbaaz Log Book 5](#)
-* [Mohammed Log Book 1](#)
-* [Mohammed Log Book 2](#)
-* [Mohammed Log Book 3](#)
-* [Mohammed Log Book 4](#)
-* [Mohammed Log Book 5](#)
+* [Arbaaz Logbook 1](#)
+* [Arbaaz Logbook 2](#)
+* [Arbaaz Logbook 3](#)
+* [Arbaaz Logbook 4](#)
+* [Arbaaz Logbook 5](#)
+* [Mohammed Logbook 1](#)
+* [Mohammed Logbook 2](#)
+* [Mohammed Logbook 3](#)
+* [Mohammed Logbook 4](#)
+* [Mohammed Logbook 5](#)
