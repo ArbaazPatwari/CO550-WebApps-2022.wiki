@@ -24,3 +24,7 @@ This wiki contains some logbook work for CW2a and module information like markin
 * [Mohammed Logbook 3](#)
 * [Mohammed Logbook 4](#)
 * [Mohammed Logbook 5](#)
+
+## [Resources] Extra resources
+
+* [Recorded Videos]()
