@@ -1,4 +1,4 @@
-# CW2 Mark Scheme Project Implementation (35% of Module mark)
+# CW2 Project Implementation Mark Scheme (35% of Module mark)
 This report should be based on the guidelines for technical reports such as listed below.
 Your third year project report is typical of academic formal reports.
 
