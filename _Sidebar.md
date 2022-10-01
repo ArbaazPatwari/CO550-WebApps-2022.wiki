@@ -4,7 +4,7 @@
 
 ## Module Information
 
-[Module Scheme](#)  
+[Module Scheme](https://github.com/ArbaazPatwari/CO550-WebApps-2022/wiki/Module-Scheme)  
 [CW1 Mark Scheme](#)  
 [CW2 Mark Scheme](#)  
 [CW2a Logbook Mark Scheme](#)  
