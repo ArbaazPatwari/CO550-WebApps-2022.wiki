@@ -27,5 +27,4 @@ This wiki contains some logbook work for CW2a and module information like markin
 
 ## [Resources] Extra resources
 
-* [Recorded Videos](#)
-* [ASP.NET Core 6.0](#)
+* [Wiki Source](https://github.com/BNU-550/WebApps21/wiki) 
