@@ -2,6 +2,10 @@
 
 This wiki contains some logbook work for CW2a and module information like marking schemes and additional resources to reference when completing this project.
 
+## [Module Scheme] Module Itinerary
+
+* [Module Scheme](#)
+ 
 ## [Mark Schemes] Assessment CW1 Project Design CW2b Project Implementation
 
 * [CW1 Mark Scheme](#)
