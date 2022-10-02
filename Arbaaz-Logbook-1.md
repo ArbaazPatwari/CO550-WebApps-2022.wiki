@@ -15,6 +15,8 @@
 
 3. A Git clone command targets an existing repository to create a copy repository (known as a clone) in a new directory, at another location. This allows developers to work on the codebase safely and privately, without making unnecessary changes to the master/ working branch.
 
+4. A branch in Git is a pointer to a snapshot of code changes, separated from the master branch and allows for an independent copy of code within the same repository. This is typically done to separate working environments between stages of development of a software or program, e.g., a feature branch will be made so features can be added and tested before they are added to the main branch of code for usage.
+
 
 ]
 
