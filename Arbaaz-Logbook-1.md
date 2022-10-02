@@ -8,7 +8,9 @@
 5. What is a pull request
 6. What is an Issue
 
-[INSERT ANSWER HERE]
+[1. Git is a Distributed Version Control System, which manages the complete file history of all source code in a repository. It tracks changes in code over time, which allows developers to work on previous or current versions. This may help in fixing bugs for systems using different versions of a software, or test code features in an isolated environment, without having to rewrite large chunks of code from the codebase.
+
+2. A commit is a recording of a change to one or more files after editing. Once a commit has been made, Git assigns a unique ID that identifies when changes were made, by which user, and which parts of the code were changed.]
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
