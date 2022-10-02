@@ -10,7 +10,12 @@
 
 [1. Git is a Distributed Version Control System, which manages the complete file history of all source code in a repository. It tracks changes in code over time, which allows developers to work on previous or current versions. This may help in fixing bugs for systems using different versions of a software, or test code features in an isolated environment, without having to rewrite large chunks of code from the codebase.
 
-2. A commit is a recording of a change to one or more files after editing. Once a commit has been made, Git assigns a unique ID that identifies when changes were made, by which user, and which parts of the code were changed.]
+2. A commit is a recording of a change to one or more files after editing. Once a commit has been made, Git assigns a unique ID that identifies when changes were made, by which user, and which parts of the code were changed. A push is a command that uploads committed changes of a file from a local repository into a remote repository. This will make sure that both repositories that include this code will be up to date. A push can only be triggered once a commit has been made. A pull command is used to fetch and download code from a remote repository, updating the local repository code so that it is matching. This pull command comprises of a git fetch (where the files will be committed and downloaded from a remote repository), and git merge (where code will combine code differences into a single branch).
+
+3. A Git clone
+
+
+]
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
