@@ -17,7 +17,9 @@
 
 4. A branch in Git is a pointer to a snapshot of code changes, separated from the master branch and allows for an independent copy of code within the same repository. This is typically done to separate working environments between stages of development of a software or program, e.g., a feature branch will be made so features can be added and tested before they are added to the main branch of code for usage.
 
+5. A pull request is a method that allows developers to notify others that personal changes to the code have been made and committed. Once a pull request is opened, a discussion and review follows - describing the changes made and if follow-up commits are required before the code is merged into the base branch. This is done to prevent unstable code from being produced, for all collaborators and users.
 
+6. An issue is a feature of GitHub that allows collaborators to post feedback about bugs or improvements to the code in a repository. It allows 'assignees' to be selected to work on the issue; additionally, labels can be assigned to categories the issue as a bug or enhancement regarding the code.
 ]
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
