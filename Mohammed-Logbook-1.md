@@ -12,11 +12,11 @@ Answers
 
 1. Git is open-source software that allows version control over files in a repository. If changes are made Git tracks them, and this software enables multiple developers to work on the same code at once. 
 
-2. Commit is if any changes happen to files it will record the changes. If a commit has been made Git will give you an identifier that will help you to recognize the changes. A push is a button that uploads your work or files to either a local or private repository. A push is a command that can and will only work once the commit stage is done. The pull command is used to grab code from a remote repository and you can download the same code to the local repository and saves the changes that have been made.
+2. Commit is if any changes happen to files it will record the changes. If a commit has been made Git will give you an identifier that will help you to recognize the differences. A push is a button that uploads your work or files to a local or private repository. A push is a command that can and will only work once the commit stage is done. The pull command is used to grab code from a remote repository and you can download the same code to the local repository and saves the changes that have been made.
 
 3. A Git clone is a certain order that is used to copy an entire repository and make a copy of it completely as well as save the changes (this is known as a clone), this allows the developers or anyone else to make changes without doing anything to the master repository. 
 
-4.    
+4. Branching in git is making a new version of the code that is separate from the main branch which allows development in a separate independent environment, this is used to prevent faulty code from affecting the main software and producing bugs across the entire code base.   
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
