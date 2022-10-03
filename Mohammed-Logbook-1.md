@@ -8,6 +8,8 @@
 5. What is a pull request
 6. What is an Issue
 
+Answers
+
 1. Git is open-source software that allows version control over files in a repository. If changes are made Git tracks them, and this software enables multiple developers to work on the same code at once. 
 
 2. Commit is if any changes happen to files it will record the changes. If a commit has been made Git will give you an identifier that will help you to recognize the changes. A push is a button that uploads your work or files to either a local or private repository. A push is a command that can and will only work once the commit stage is done. The pull command is used to grab code from a remote repository and you can download the same code to the local repository and saves the changes that have been made.
