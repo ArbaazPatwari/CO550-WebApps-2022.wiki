@@ -20,7 +20,7 @@ Answers
 
 5. A pull request is a notification for the other developers to acknowledge that changes to the repository have been made and should be pulled as well as merged 
 
-6. A Git issue is a tracking tool that works with your GitHub repository.
+6. A Git issue is a tracking tool that works with your GitHub repository. 
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
