@@ -2,13 +2,13 @@
 
 ## Question 1 (12 marks) – Explain Git
 1. What is it?
-2. What is commit, push and pull
-3. What is clone
+2. What are commit, push and pull
+3. What is a clone
 4. What is branching
 5. What is a pull request
 6. What is an Issue
 
-[INSERT ANSWER HERE]
+[1. Git is open-source software that allows version control over files in a repository. If changes are made git tracks them. This software allows multiple developers to work on the same code at once. 2. Comiit is an ]
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
