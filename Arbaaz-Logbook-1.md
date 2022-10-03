@@ -27,7 +27,7 @@
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-## Answer 2
+## *Answer 2*
 
 [
 
