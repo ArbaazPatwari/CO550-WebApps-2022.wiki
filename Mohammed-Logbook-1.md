@@ -16,7 +16,11 @@ Answers
 
 3. A Git clone is a certain order that is used to copy an entire repository and make a copy of it completely as well as save the changes (this is known as a clone), this allows the developers or anyone else to make changes without doing anything to the master repository. 
 
-4. Branching in git is making a new version of the code that is separate from the main branch which allows development in a separate independent environment, this is used to prevent faulty code from affecting the main software and producing bugs across the entire code base.   
+4. Branching in git is making a new version of the code that is separate from the main branch which allows development in a separate independent environment, this is used to prevent faulty code from affecting the main software and producing bugs across the entire code base.  
+
+5. A pull request is a notification for the other developers to acknowledge that changes to the repository have been made and should be pulled as well as merged 
+
+6. A Git issue is a tracking tool that works with your GitHub repository.
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
