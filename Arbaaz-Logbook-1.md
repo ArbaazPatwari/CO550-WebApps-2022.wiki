@@ -27,7 +27,7 @@
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-## *Answer 2*
+### *Answer 2*
 
 [
 
@@ -38,7 +38,7 @@ Minification is the process of compressing any unnecessary characters or data in
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
-## *Answer 3*
+### *Answer 3*
 
 [
 
@@ -49,7 +49,7 @@ Bootstrap is a CSS framework that allows web developers to build responsive and 
 ## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-## Answer 4
+### Answer 4
 
 [
 
