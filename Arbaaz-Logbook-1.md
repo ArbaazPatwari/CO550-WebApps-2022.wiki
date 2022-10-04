@@ -68,7 +68,7 @@ It would not be advantageous because it would take a lot of time to code and dev
 
 [
 
-The question mark in the following declaration means...
+The question mark in the following declaration means nullable type. This allows a data type's value to be set to a special value of null. This can be useful when incoming data from a file or database provides a null value rather than the specific data type (e.g., a value is undefined or missing), which could then be used to execute a different function. 
 
 ]
 
