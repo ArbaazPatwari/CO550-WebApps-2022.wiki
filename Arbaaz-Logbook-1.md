@@ -79,4 +79,10 @@ The question mark in the following declaration means nullable type. This allows 
 3. The MVVM design pattern used by Razor Pages
 4. Explain Dependancy Injection
 
-[INSERT ANSWERS HERE]
+### *Answer 6*
+
+[
+
+1.
+
+]
