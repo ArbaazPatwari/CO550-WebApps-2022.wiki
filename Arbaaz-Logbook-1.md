@@ -49,10 +49,11 @@ Bootstrap is a CSS framework that allows web developers to build responsive and 
 ## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-### Answer 4
+### *Answer 4*
 
 [
 
+It would not be advantageous because it would take a lot of time to code and develop a fully custom login system - this increases development time and raises the potential to become outdated or unpopular as other systems are favoured first. Visual Studio offers template projects such as Web Form and MVC Web Application, and there is an API called Identity for ASP.NET Core to handle authentication and profile data.
 
 ]
 
@@ -63,8 +64,13 @@ Explain why it would not be advantageous to build your own user registration and
     public ActionResult Details(int? id)
 }
 ```
+### *Answer 5*
 
-[INSERT ANSWER HERE]
+[
+
+The question mark in the following declaration means...
+
+]
 
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 
