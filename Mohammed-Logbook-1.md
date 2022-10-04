@@ -34,7 +34,7 @@ Why it is useful for building web interface layouts. How many columns is the boo
 ## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+[As it would take a lot of time to develop and construct a fully customized login system, it would not be beneficial. This would slow down progress and increase the likelihood that other systems would be preferred before it, which would make it outdated or unpopular. The Web Form and MVC Web Application template projects are provided in Visual Studio.]
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
