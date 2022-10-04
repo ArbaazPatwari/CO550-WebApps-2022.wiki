@@ -24,7 +24,7 @@ Answers
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-[In order to make the code run more quickly and reduce bandwidth usage and loading times, minification involves compressing any extraneous characters or data in markup or scripts. Although functionality is maintained, the size of the minified file can be decreased by up to 60%. However, it is no longer human-readable (very difficult to read).]
+[In order to make the code run more quickly and reduce bandwidth usage and loading times, minification involves compressing any extraneous characters or data in markup or scripts. Although functionality is maintained, however, it is extremely difficult to read]
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
