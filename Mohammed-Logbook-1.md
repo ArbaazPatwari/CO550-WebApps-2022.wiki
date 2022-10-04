@@ -44,7 +44,7 @@ Explain why it would not be advantageous to build your own user registration and
 }
 ```
 
-[INSERT ANSWER HERE]
+[The following declaration's question mark denotes a nullable type. This enables the outstanding value of null to be assigned as the value of a data type. When incoming data from a file or database returns a null value rather than the intended data type (for example, when a value is undefined or absent), this might be helpful since it allows for the execution of an alternative function.]
 
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 
