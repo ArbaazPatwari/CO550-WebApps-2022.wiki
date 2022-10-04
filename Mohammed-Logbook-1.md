@@ -29,7 +29,7 @@ Answers
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
-[INSERT ANSWER HERE]
+[A CSS framework called Bootstrap makes it simple for web designers to create responsive and mobile-first websites. It includes elements and operations created with HTML and other languages which can be exported from a personal version and a link from certain languages. Modern browsers all support it and it provides preset elements like forms, buttons, and other design patterns which would require a lot of time to manually code, it is useful when designing web interface layouts. Depending on the size of the screen, its responsive grid and pictures are good at showing material proportionally, guaranteeing better views on any device. ]
 
 ## Question 4 (2 mark) – User Registration and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
