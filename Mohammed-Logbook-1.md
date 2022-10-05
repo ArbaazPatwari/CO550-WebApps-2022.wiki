@@ -49,8 +49,15 @@ Explain why it would not be advantageous to build your own user registration and
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 
 1. MVC design pattern and the different roles of Models, Views, and Controllers. 
-2. Razor syntax, Using C# mixed with html in your Views/Pages?
+2. Razor syntax, Using C# mixed with HTML in your Views/Pages?
 3. The MVVM design pattern used by Razor Pages
 4. Explain Dependency Injection
 
-[INSERT ANSWERS HERE]
+[1. A data model, presentation information, and control information must all be included in an application, according to the Model View Controller (MVC) design pattern. Each of them needs to be divided into separate items in order to follow the pattern. Despite the fact it isn't for complete applications, MVC is more of an example application. A view is a software class that includes a template and data form and generates a response for the browser in the context of a Model View Controller (MVC) architecture. Data is received from the MVC Controller and packaged before being presented to the browser for display. According to the front controller design pattern, each request for a resource in an application will first be handled by one handler before being forwarded to the handler who is most suited to handle that particular sort of request. Other helpers may be employed by the front controller to complete the dispatching mechanism.
+
+2. The suggested framework for cross-platform server-side HTML generation is Razor Pages. In order to create dynamic content for browsers, Razor Pages takes use of the well-liked C# programming language for server-side development and the simple-to-learn Razor templating syntax.
+
+3. Applications using the MVVM design have the presentation and model on the same layer. It is widely used in WPF, the creation of mobile applications, and some JavaScript frameworks. The display is automatically updated to reflect changes to the underlying model is one of MVVM's key features.
+
+4. Programming technique called Dependency Injection (DI) makes a class independent of its inputs. Directly shake - up objects within the class limits the class's flexibility because it ties the class to specific objects and prevents changing the instantiation later on without affecting the class.
+] 
