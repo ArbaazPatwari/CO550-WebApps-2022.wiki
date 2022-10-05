@@ -83,6 +83,6 @@ The question mark in the following declaration means nullable type. This allows 
 
 [
 
-1.
+1. MVC is a design pattern in software that is used to implement user interfaces, data, and controlling logic. It provides the principle of 'separation of concerns' - this means that the code is easier to maintain by being managed by different services. The Model manages data and business logic.
 
 ]
