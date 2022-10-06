@@ -24,7 +24,8 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 Explain the difference between client-side code and server-side code.
 
-[INSERT ANSWER HERE]
+[A client-side code is where the code is run on the user's device. A server-side code is where the code is run on the server.
+On the server-side code it usually interacts with the permanent storage such as database and files, the client-side code however, the client-side code only allows you to interact directly with the HTML elements such as textboxes, buttons, list boxes and buttons.]
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
