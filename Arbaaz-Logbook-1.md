@@ -87,4 +87,6 @@ The question mark in the following declaration means [nullable type](https://lea
 
 2. Razor is a markup syntax that allows the embedding of server-based code (like C#) into web pages. It will evaluate C# expressions where the @ symbol is present and render them in HTML. C# code can be embedded with the @ symbol followed by { } symbols storing some code. When a @ symbol is followed by a [Razor reserved keyword](https://learn.microsoft.com/en-us/aspnet/core/mvc/views/razor?view=aspnetcore-6.0#razor-reserved-keywords), Razor-specific markup will be available, otherwise plain HTML will be used with Razer code.
 
+3. The Model-View-ViewModel is a design pattern that Razor Pages operates by. It includes the model and controller code within the Razor Page to make an MVVM framework - enabling two way data binding and still enables separation of concerns. In MVC, the controller 
+
 ]
