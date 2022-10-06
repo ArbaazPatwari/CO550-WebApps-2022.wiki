@@ -85,6 +85,6 @@ The question mark in the following declaration means nullable type. This allows 
 
 1. MVC is a design pattern in software that is used to implement user interfaces, data, and controlling logic. It provides the principle of 'separation of concerns' - this means that the code is easier to maintain because it is managed by different services (quicker to test and reduced risk of errors). The Model manages data and business logic. It will interact with a database to handle validation, saving, updating entries. The View handles the display of data (presentation), and user interaction. It will change the appearance of a page based on model data the controller sends it, and will return it to the controller for delivery to the user when they request data from the application. The Controller routes commands to both the model and view. It will send commands to update the model's state, and to the view to change the presentation.
 
-2. 
+2. Razor is a markup syntax that allows the embedding of server-based code (like C#) into web pages. It will evaluate C# expressions 
 
 ]
