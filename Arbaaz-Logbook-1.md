@@ -89,6 +89,6 @@ The question mark in the following declaration means [nullable type](https://lea
 
 3. The [Model-View-ViewModel](https://www.guru99.com/mvc-vs-mvvm.html) is a design pattern that Razor Pages operates by. It includes the model and controller code within the Razor Page to make an MVVM framework - enabling two way data binding and separation of concerns. It is similar to MVC, but the controller is the entry point to the application in MVC, while it is the View in MVVM. MVVM is also easy to test.
 
-4. Dependency injection is a...
+4. Dependency injection is a design pattern used to implement Inversion of Control (IoC) - where classes are loosely coupled and this makes the code easier to maintain and test. It allows the creation of dependent objects outside of the class so that methods can be tested but won't affect real data like some stored in a database.
 
 ]
