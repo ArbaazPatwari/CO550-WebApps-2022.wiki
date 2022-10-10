@@ -24,9 +24,22 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 Explain the difference between client-side code and server-side code.
 
-[INSERT ANSWER HERE]
+### *Answer 3*
+
+[
+
+[Client-side code](https://www.lytics.com/blog/client-side-vs-server-side-everything-you-need-to-know/#:~:text=So%20client%20side%20scripting%20runs,response%20to%20the%20client%20device.) is code that specifically runs and executes on a client computer (that requests an internet/web service from a server). Some examples of client-side coding languages are HTML, CSS, JavaScript. For example, web pages are rendered in the browser using these client-side languages to display information to the user in a human readable and graphic way. On the other hand, server-side code specifically runs and executes on a server that provides services and data to a client computer that requests it. Some examples of server-side coding languages are PHP, Java, C#. For example, information like stock levels stored in a database can be retrieved and outputted into a web app or site without user interaction for security and privacy purposes.
+
+]
 
 ## Question 4 (2 marks)
+
 What is the purpose of a database in a web application?
 
-[INSERT ANSWER HERE]
+### *Answer 4*
+
+[
+
+A  
+
+]
