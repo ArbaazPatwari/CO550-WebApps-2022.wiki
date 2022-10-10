@@ -20,7 +20,7 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
 
-## Question 3 (2 markS)
+## Question 3 (2 marks)
 
 Explain the difference between client-side code and server-side code.
 
