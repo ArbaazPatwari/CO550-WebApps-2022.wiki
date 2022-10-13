@@ -7,7 +7,9 @@ Create a simple Razor Pages script which lets a user enter their name and email 
 Make sure that your form can only accept a valid email address, and displays a suitable error message if no name
 is entered. 
 
-[Link to Repository with Web Forms Code](https://github.com/ArbaazPatwari/CO550-Logbook-code-2022/tree/master/logbook-2/web-forms)   
+[Link to Repository with Web Forms Code](https://github.com/ArbaazPatwari/CO550-Logbook-code-2022/tree/master/logbook-2/web-forms)
+
+Task 1 Razor Page code is able to accept only a valid email address and display a suitable error message if name input is blank.   
 
 ![Screenshot 1](https://github.com/ArbaazPatwari/CO550-Logbook-code-2022/blob/master/logbook-2/web-forms/Testing/screenshot-one.png)
 
