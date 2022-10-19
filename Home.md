@@ -1,4 +1,4 @@
-# CO550 WebApps Wiki (Arbaaz, Mohammed)
+# CO550 WebApps Wiki (Arbaaz, Mohammed, Brian)
 
 This wiki contains some logbook work for CW2a and module information like marking schemes and additional resources to reference when completing this project.
 
