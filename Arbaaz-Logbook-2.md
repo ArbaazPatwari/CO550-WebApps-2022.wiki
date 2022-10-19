@@ -9,7 +9,7 @@ is entered.
 
 [Link to Repository with Web Forms Code](https://github.com/ArbaazPatwari/CO550-Logbook-code-2022/tree/master/logbook-2/web-forms)
 
-Task 1 Razor Pages code is able to accept only a valid email address and display a suitable error message if name input is blank.   
+Task 1 features - Razor Pages code is able to accept only a valid email address and display a suitable error message if name input is blank.   
 
 ![Screenshot 1](https://github.com/ArbaazPatwari/CO550-Logbook-code-2022/blob/master/logbook-2/web-forms/Testing/screenshot-one.png)
 
