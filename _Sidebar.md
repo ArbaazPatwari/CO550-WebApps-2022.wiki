@@ -17,7 +17,7 @@
 [Brian Logbook 2](https://github.com/ArbaazPatwari/CO550-WebApps-2022/wiki/Brian-Logbook-2)  
 [Brian Logbook 3](https://github.com/ArbaazPatwari/CO550-WebApps-2022/wiki/Brian-Logbook-3)  
 [Brian Logbook 4](https://github.com/ArbaazPatwari/CO550-WebApps-2022/wiki/Brian-Logbook-4)  
-[Brian Logbook 5](https://github.com/ArbaazPatwari/CO550-WebApps-2022/wiki/Brian-Logbook-5)  
+[Brian Logbook 5](https://github.com/ArbaazPatwari/CO550-WebApps-2022/wiki/Brian-Logbook-5)
 
 ### Mohammed Logbooks
 
