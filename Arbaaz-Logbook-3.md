@@ -78,7 +78,13 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+### Answer 5
+
+[
+
+
+
+]
 
 ## Question 6 (6 marks)
 
@@ -89,10 +95,22 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
+### Answer 6
+
+[
+
+
+
+]
 
 ## Question 7 (2 mark): 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+### Answer 7
+
+[
+
+
+
+]
