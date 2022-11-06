@@ -15,28 +15,27 @@ Task 1 features - Razor Pages code is able to accept only a valid email address 
 
 ![Screenshot 1](https://github.com/ArbaazPatwari/CO550-RP-WebForms/blob/master/web-forms/Testing/screenshot-one.png)
 
+### Screenshot 2
+
 ![Screenshot 2](https://github.com/ArbaazPatwari/CO550-RP-WebForms/blob/master/web-forms/Testing/screenshot-two.png)
 
-Screenshot 2
+###Screenshot 3
 
 ![Screenshot 3](https://github.com/ArbaazPatwari/CO550-RP-WebForms/blob/master/web-forms/Testing/screenshot-three.png)
 
-Screenshot 3
+### Screenshot 4
 
 ![Screenshot 4](https://github.com/ArbaazPatwari/CO550-RP-WebForms/blob/master/web-forms/Testing/screenshot-four.png)
 
-Screenshot 4
+### Screenshot 5
 
 ![Screenshot 5](https://github.com/ArbaazPatwari/CO550-RP-WebForms/blob/master/web-forms/Testing/screenshot-five.png)
 
-Screenshot 5
+### Screenshot 6
 
 Below is some Hello World test code from Unit 2 Slide
 
 ![Screenshot 6](https://github.com/ArbaazPatwari/CO550-RP-WebForms/blob/master/web-forms/Testing/screenshot-six.png)
-
-Screenshot 6
-
 
 ## Task 2 (4 marks)
 
