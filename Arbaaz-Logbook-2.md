@@ -11,9 +11,9 @@ is entered.
 
 Task 1 features - Razor Pages code is able to accept only a valid email address and display a suitable error message if name input is blank.   
 
-![Screenshot 1](https://github.com/ArbaazPatwari/CO550-RP-WebForms/blob/master/web-forms/Testing/screenshot-one.png)
+### Screenshot 1
 
-Screenshot 1
+![Screenshot 1](https://github.com/ArbaazPatwari/CO550-RP-WebForms/blob/master/web-forms/Testing/screenshot-one.png)
 
 ![Screenshot 2](https://github.com/ArbaazPatwari/CO550-RP-WebForms/blob/master/web-forms/Testing/screenshot-two.png)
 
