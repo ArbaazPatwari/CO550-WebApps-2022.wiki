@@ -19,7 +19,7 @@ Task 1 features - Razor Pages code is able to accept only a valid email address 
 
 ![Screenshot 2](https://github.com/ArbaazPatwari/CO550-RP-WebForms/blob/master/web-forms/Testing/screenshot-two.png)
 
-###Screenshot 3
+### Screenshot 3
 
 ![Screenshot 3](https://github.com/ArbaazPatwari/CO550-RP-WebForms/blob/master/web-forms/Testing/screenshot-three.png)
 
