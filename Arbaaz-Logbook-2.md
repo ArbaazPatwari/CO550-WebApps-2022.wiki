@@ -43,7 +43,27 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 [Link to repository with Currency Convertor Code](https://github.com/ArbaazPatwari/CO550-RP-CurrencyConvertor) 
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+Task 2 features - Razor Pages code accepts a decimal number for Pounds in the input field and converts it to a Euro value using a hard-coded exchange rate. It is accurate to 2 decimal places, and can return nothing if the input entered is blank. 
+
+### Screenshot 1
+
+![Screenshot 1](https://github.com/ArbaazPatwari/CO550-RP-CurrencyConvertor/blob/master/currency-converter/Testing/screenshot-one.png)
+
+### Screenshot 2
+
+![Screenshot 2](https://github.com/ArbaazPatwari/CO550-RP-CurrencyConvertor/blob/master/currency-converter/Testing/screenshot-two.png)
+
+### Screenshot 3
+
+![Screenshot 3](https://github.com/ArbaazPatwari/CO550-RP-CurrencyConvertor/blob/master/currency-converter/Testing/screenshot-three.png)
+
+### Screenshot 4
+
+![Screenshot 4](https://github.com/ArbaazPatwari/CO550-RP-CurrencyConvertor/blob/master/currency-converter/Testing/screenshot-four.png)
+
+### Screenshot 5
+
+![Screenshot 5](https://github.com/ArbaazPatwari/CO550-RP-CurrencyConvertor/blob/master/currency-converter/Testing/screenshot-five.png)
 
 ## Question 3 (2 marks)
 
