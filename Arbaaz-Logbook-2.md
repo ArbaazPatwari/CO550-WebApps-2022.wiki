@@ -41,7 +41,7 @@ Below is some Hello World test code from Unit 2 Slide
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+[Link to repository with Currency Convertor Code](https://github.com/ArbaazPatwari/CO550-RP-CurrencyConvertor) 
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
 
