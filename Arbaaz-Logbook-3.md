@@ -99,7 +99,7 @@ Research the following concepts and explain in your own words what they are and 
 
 [
 
-
+The database first EF development approach is a concept that generates a data model from an existing database. By using the EF designer tool within Visual Studio, a model can be generated as an .edmx file based on a schema using XML. The schema defines classes and properties of database objects. The designer tool will also produce a view of the data, where the .edmx file can be altered. It is different to the other approaches because it requires a model first.
 
 ]
 
