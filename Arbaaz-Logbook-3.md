@@ -82,7 +82,7 @@ Explain one benefit of using the Entity Framework (EF) approach instead of direc
 
 [
 
-The [Entity Framework](https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/ef/overview) allows developers to work with data in the form of domain-specific objects and properties (e.g., customers & addresses).
+The [Entity Framework](https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/ef/overview) allows developers to work with data in the form of domain-specific objects and properties (e.g., customers & customer addresses). One benefit of the EF approach is that it offers a high level of abstraction when handling data. This reduces complexity of a database's design, making it easier to maintain.
 
 ]
 
