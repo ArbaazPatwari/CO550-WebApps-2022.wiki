@@ -99,7 +99,12 @@ Research the following concepts and explain in your own words what they are and 
 
 [
 
-The database first EF development approach is a concept that generates a data model from an existing database. By using the EF designer tool within Visual Studio, a model can be generated as an .edmx file based on a schema using XML. The schema defines classes and properties of database objects. The designer tool will also produce a view of the data, where the .edmx file can be altered. It is different to the other approaches because it requires a model first.
+The Database First EF development approach is a concept that generates a data model from an existing database. By using the EF designer tool within Visual Studio, a model can be generated as an .edmx file based on a schema using XML. The schema defines classes and properties of database objects. The designer tool will also produce a view of the data, where the .edmx file can be altered. It is different to the other approaches because it requires a database first.
+
+The Model First EF development approach is a concept that can generate a database after making a model. By using the EF designer in Visual Studio, an .edmx file can be created to make a model, and the tool can make a database using DDL (data definition language). It is different to the other approaches because it does not require a database first.
+
+The Code First EF development approach is a concept that can complete a database and model through coding classes and properties first. It can work whether the developer has made a database or not. If so, the EF tools can generate a model and database from the code, and handles the model schema with 
+special mapping API. If there is no database, the Code First Migrations can deploy and update changes to a database that is generated from code classes. It is different to the other approaches because it requires a set of code to start, and specific functions to interface the code with a database or creating and publishing a database. It can be performed whether the developer has made a database or not.
 
 ]
 
