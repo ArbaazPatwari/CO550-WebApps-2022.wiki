@@ -9,12 +9,14 @@ is entered.
 
 *[INSERT A LINK TO YOUR GITHUB CODE HERE]*     
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+![Screenshot 1](https://github.com/Loqman786/Razer-Pages-Web-Forms/blob/main/Screenshots/Razer%20pages.jpg)
+![Screenshot 2](https://github.com/Loqman786/Razer-Pages-Web-Forms/blob/main/Screenshots/razer%20pages%202.jpg)
+![Screenshot 3](https://github.com/Loqman786/Razer-Pages-Web-Forms/blob/main/Screenshots/razer%20pages%203.jpg)
 
 
 ## Task 2 (4 marks)
 
-Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
+Implement a simple currency converter script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
 *[INSERT A LINK TO YOUR GITHUB CODE HERE]*
 
