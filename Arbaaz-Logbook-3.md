@@ -103,8 +103,7 @@ The Database First EF development approach is a concept that generates a data mo
 
 The Model First EF development approach is a concept that can generate a database after making a model. By using the EF designer in Visual Studio, an .edmx file can be created to make a model, and the tool can make a database using DDL (data definition language). It is different to the other approaches because it does not require a database first.
 
-The Code First EF development approach is a concept that can complete a database and model through coding classes and properties first. It can work whether the developer has made a database or not. If so, the EF tools can generate a model and database from the code, and handles the model schema with 
-special mapping API. If there is no database, the Code First Migrations can deploy and update changes to a database that is generated from code classes. It is different to the other approaches because it requires a set of code to start, and specific functions to interface the code with a database or creating and publishing a database. It can be performed whether the developer has made a database or not.
+The Code First EF development approach is a concept that can complete a database and model through coding classes and properties first. It can work whether the developer has made a database or not. If so, the EF tools can generate a model and database from the code, and handles the model schema with special mapping API. If there is no database, the Code First Migrations can deploy and update changes to a database that is generated from code classes. It is different to the other approaches because it requires a set of code to start, and specific functions to interface the code with a database or creating and publishing a database. It can be performed whether the developer has made a database or not.
 
 ]
 
@@ -116,6 +115,6 @@ Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tu
 
 [
 
-For task 1, 
+For task 1, we are using a Model First development approach because a data model is initially added, without having a database prior to this.
 
 ]
