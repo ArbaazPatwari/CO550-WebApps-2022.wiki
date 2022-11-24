@@ -1,4 +1,4 @@
-# CO550 LogBook 1 (20%)
+# CO550 LogBook 1 (10%)
 
 ## Question 1 (12 marks) – Explain Git
 1. What is it?
