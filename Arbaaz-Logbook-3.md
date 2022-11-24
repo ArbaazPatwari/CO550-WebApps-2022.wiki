@@ -19,7 +19,25 @@ Screenshot your code and working UI where appropriate
 
 Task 1 features - A Razor Pages web app has a model that is scaffolded, and has three movies added to it.
 
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+### Screenshot 1
+
+![Screenshot 1](https://github.com/ArbaazPatwari/CO550-RP-Movies/blob/master/RazorPagesMovie/Testing/screenshot-one.png)
+
+### Screenshot 2
+
+![Screenshot 2](https://github.com/ArbaazPatwari/CO550-RP-Movies/blob/master/RazorPagesMovie/Testing/screenshot-two.png)
+
+### Screenshot 3
+
+![Screenshot 3](https://github.com/ArbaazPatwari/CO550-RP-Movies/blob/master/RazorPagesMovie/Testing/screenshot-three.png)
+
+### Screenshot 4
+
+![Screenshot 4](https://github.com/ArbaazPatwari/CO550-RP-Movies/blob/master/RazorPagesMovie/Testing/screenshot-four.png)
+
+### Screenshot 5
+
+![Screenshot 5](https://github.com/ArbaazPatwari/CO550-RP-Movies/blob/master/RazorPagesMovie/Testing/screenshot-five.png)
 
  
 ## Task 2 MVC Movies (8 Marks)
