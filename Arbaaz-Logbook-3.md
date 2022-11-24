@@ -15,7 +15,10 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[Link to Repository with Razor Pages Movies code](https://github.com/ArbaazPatwari/CO550-RP-Movies)
+
+Task 1 features - A Razor Pages web app has a model that is scaffolded, and has three movies added to it.
+
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
  
