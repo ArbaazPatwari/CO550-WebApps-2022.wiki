@@ -1,4 +1,4 @@
-# CO550 LogBook 5 (20%)
+# CO550 LogBook 5 (25%)
 
 ## Question 1 (4 marks) Blazor
  
