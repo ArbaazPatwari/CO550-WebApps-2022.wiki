@@ -17,7 +17,7 @@ Screenshot your code and working UI where appropriate
 
 [Link to Repository with Razor Pages Movies code](https://github.com/ArbaazPatwari/CO550-RP-Movies)
 
-Task 1 features - A Razor Pages web app has a model that is scaffolded, and has three movies added to it.
+Task 1 features - A Razor Pages web app that has a model that is scaffolded, and has three movies added to it.
 
 ### Screenshot 1
 
@@ -39,7 +39,7 @@ Task 1 features - A Razor Pages web app has a model that is scaffolded, and has 
 
 ![Screenshot 5](https://github.com/ArbaazPatwari/CO550-RP-Movies/blob/master/RazorPagesMovie/Testing/screenshot-five.png)
 
- 
+
 ## Task 2 MVC Movies (8 Marks)
 
 Complete Step 1-4 of the ASP.NET Core MVC Movies tutorial here:
@@ -56,6 +56,8 @@ Screenshot your code and working UI where appropriate
 
 [Link to Repository with MVC Movies code](https://github.com/ArbaazPatwari/CO550-MVC-Movies)
 
+Task 2 features - An MVC web app that has a model that is scaffolded, and has three movies added to it.
+
 ### Screenshot 1
 
 ![Screenshot 1](https://github.com/ArbaazPatwari/CO550-MVC-Movies/blob/master/MvcMovie/Testing/screenshot-one.png)
@@ -71,6 +73,7 @@ Screenshot your code and working UI where appropriate
 ### Screenshot 4
 
 ![Screenshot 4](https://github.com/ArbaazPatwari/CO550-MVC-Movies/blob/master/MvcMovie/Testing/screenshot-four.png)
+
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
