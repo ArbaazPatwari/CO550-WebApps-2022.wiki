@@ -54,8 +54,23 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Link to Repository with MVC Movies code](https://github.com/ArbaazPatwari/CO550-MVC-Movies)
+
+### Screenshot 1
+
+![Screenshot 1](https://github.com/ArbaazPatwari/CO550-MVC-Movies/blob/master/MvcMovie/Testing/screenshot-one.png)
+
+### Screenshot 2
+
+![Screenshot 2](https://github.com/ArbaazPatwari/CO550-MVC-Movies/blob/master/MvcMovie/Testing/screenshot-two.png)
+
+### Screenshot 3
+
+![Screenshot 3](https://github.com/ArbaazPatwari/CO550-MVC-Movies/blob/master/MvcMovie/Testing/screenshot-three.png)
+
+### Screenshot 4
+
+![Screenshot 4](https://github.com/ArbaazPatwari/CO550-MVC-Movies/blob/master/MvcMovie/Testing/screenshot-four.png)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
