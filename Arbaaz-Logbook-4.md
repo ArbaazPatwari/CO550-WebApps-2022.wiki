@@ -25,6 +25,14 @@ their enrolled course details on the one page/view
 
 Explain what over posting is and how to protect against it.
 
+### Answer 3
+
+[
+
+[Over posting](https://andrewlock.net/preventing-mass-assignment-or-over-posting-in-asp-net-core/) (known as mass assignment) is a type of attack used on websites where the HTTP request is altered with model-binding statements. It is a type of injection that allows a bad actor to exploit the model of a web app with unexpected values; this can grant unauthorised access to CRUD operations for the site, or a premium [subscription](https://blog.pentesteracademy.com/hunting-for-mass-assignment-56ed73095eda) for example.
+
+]
+
 ## Task 4 (20 marks) – Sort, Filter 
 
 Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
