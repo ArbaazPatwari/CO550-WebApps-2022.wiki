@@ -7,7 +7,7 @@ Research and explain what ASP.NET Scaffolding is and why it is useful
 
 [
 
-[Scaffolding](https://learn.microsoft.com/en-us/aspnet/visual-studio/overview/2013/aspnet-scaffolding-overview) is framework for generating code in ASP.NET MVC and Web applications. It is used to generate code via Entity Framework for CRUD operations for interaction with a database. It is useful because it can reduce the amount of time to develop apps with databases in a project because it removes the need to manually query data.
+[Scaffolding](https://learn.microsoft.com/en-us/aspnet/visual-studio/overview/2013/aspnet-scaffolding-overview) is a framework for generating code in ASP.NET MVC and Web applications. It generates code via Entity Framework for CRUD operations to interact with a database. It is useful because it can reduce the amount of time to develop apps with databases in a project because it removes the need to manually query data.
 
 ]
 
