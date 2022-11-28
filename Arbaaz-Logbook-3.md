@@ -2,7 +2,7 @@
 
 ## Task 1 Razor Pages Movies (8 Marks)
 
-Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:
+Complete Step 1-4 of the ASP.NET Core Razor Pages Movies tutorial here:
 
 [ASP.NET Core 6.0 Razor Pages Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/razor-pages/?view=aspnetcore-6.0)     
 
@@ -42,7 +42,7 @@ Task 1 features - A Razor Pages web app has a model that is scaffolded, and has 
  
 ## Task 2 MVC Movies (8 Marks)
 
-Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
+Complete Step 1-4 of the ASP.NET Core MVC Movies tutorial here:
 
 [ASP.NET Core 6.0 MVC Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-6.0&tabs=visual-studio)     
 
