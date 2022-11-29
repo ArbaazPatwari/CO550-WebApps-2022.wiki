@@ -20,10 +20,10 @@ Implement a simple currency converter script using Razor Pages.  You may hard-co
 
 *[INSERT A LINK TO YOUR GITHUB CODE HERE]*
 
-![Screenshot 1](https://github.com/Loqman786/currency-converter-pages/blob/master/screenshots/Screenshot%201.jpg)]
-![Screenshot 2](https://github.com/Loqman786/currency-converter-pages/blob/master/screenshots/screenshot%202.jpg)]
-![Screenshot 3](https://github.com/Loqman786/currency-converter-pages/blob/master/screenshots/screenshot%203.jpg)]
-![Screenshot 4](https://github.com/Loqman786/currency-converter-pages/blob/master/screenshots/sreenshot%204.jpg)]
+![Screenshot 1](https://github.com/Loqman786/currency-converter-pages/blob/master/screenshots/Screenshot%201.jpg)
+![Screenshot 2](https://github.com/Loqman786/currency-converter-pages/blob/master/screenshots/screenshot%202.jpg)
+![Screenshot 3](https://github.com/Loqman786/currency-converter-pages/blob/master/screenshots/screenshot%203.jpg)
+![Screenshot 4](https://github.com/Loqman786/currency-converter-pages/blob/master/screenshots/sreenshot%204.jpg)
 
 ## Question 3 (2 markS)
 
