@@ -8,7 +8,9 @@ Research and explain two advantages of using Blazor over ASP.NET MVC or Razor Pa
 
 [
 
-One advantage of using Blazor over
+One advantage of using [Blazor](https://iviewlabs.medium.com/4-benefits-of-using-blazor-framework-for-full-stack-web-apps-1203fac62506) over Razor Pages or ASP.NET MVC is its versatility in deployment. Its code for single page applications (SPA) can be executed either on the server or in the browser which may be useful in different scenarios. Code may be processed on the server to reduce bandwidth to the client, or may be processed offline in the browser due to unstable client connections to the server.
+
+Another advantage is 
 
 ]
 
