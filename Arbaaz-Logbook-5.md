@@ -8,7 +8,7 @@ Research and explain two advantages of using Blazor over ASP.NET MVC or Razor Pa
 
 [
 
-
+One advantage of using Blazor over
 
 ]
 
