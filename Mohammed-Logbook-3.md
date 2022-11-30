@@ -78,7 +78,7 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+[When opposed to direct data access, developer speed is the key advantage of EF. Assembly code is now rarely written by developers; instead, we let the compiler produce it. We will use technologies like EF more and quit writing SQL as they improve.]
 
 ## Question 6 (6 marks)
 
