@@ -35,4 +35,4 @@ On the server-side code it usually interacts with the permanent storage such as 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
 
-[INSERT ANSWER HERE]
+[A database application can be used to complete transactions, and store and retrieve data. For example, when a person logs into their social media account,  for example, Snapchat authenticates them using a user database.]
