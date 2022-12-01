@@ -19,23 +19,23 @@ Screenshot your code and working UI where appropriate
 
 Task 1 features - A Razor Pages web app that has a model that is scaffolded, and has three movies added to it.
 
-### Screenshot 1
+### Screenshot 1 - Created Razor Pages web app
 
 ![Screenshot 1](https://github.com/ArbaazPatwari/CO550-RP-Movies/blob/master/RazorPagesMovie/Testing/screenshot-one.png)
 
-### Screenshot 2
+### Screenshot 2 - Added a model
 
 ![Screenshot 2](https://github.com/ArbaazPatwari/CO550-RP-Movies/blob/master/RazorPagesMovie/Testing/screenshot-two.png)
 
-### Screenshot 3
+### Screenshot 3 - Overview of Movie Create page
 
 ![Screenshot 3](https://github.com/ArbaazPatwari/CO550-RP-Movies/blob/master/RazorPagesMovie/Testing/screenshot-three.png)
 
-### Screenshot 4
+### Screenshot 4 - Scaffolded the model
 
 ![Screenshot 4](https://github.com/ArbaazPatwari/CO550-RP-Movies/blob/master/RazorPagesMovie/Testing/screenshot-four.png)
 
-### Screenshot 5
+### Screenshot 5 - Added my 3 favourite movies
 
 ![Screenshot 5](https://github.com/ArbaazPatwari/CO550-RP-Movies/blob/master/RazorPagesMovie/Testing/screenshot-five.png)
 
