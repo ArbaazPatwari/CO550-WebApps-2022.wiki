@@ -95,7 +95,7 @@ Screenshot your code and working UI where appropriate
 
 Task 3 features - A functioning web app with a model that has been scaffolded, and contains a seeded database
 
-### Screenshot 1 - Setup Core Web App
+### Screenshot 1 - Set up Core web app
 
 ![Screenshot 1](https://github.com/ArbaazPatwari/CO550-RP-Contoso-P1/blob/master/ASP_Razor_Contoso/Testing/screenshot-one.png)
 
