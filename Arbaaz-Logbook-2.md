@@ -11,27 +11,27 @@ is entered.
 
 Task 1 features - Razor Pages code is able to accept only a valid email address and display a suitable error message if name input is blank.   
 
-### Screenshot 1
+### Screenshot 1 - Created Web Forms program
 
 ![Screenshot 1](https://github.com/ArbaazPatwari/CO550-RP-WebForms/blob/master/web-forms/Testing/screenshot-one.png)
 
-### Screenshot 2
+### Screenshot 2 - Requires name value
 
 ![Screenshot 2](https://github.com/ArbaazPatwari/CO550-RP-WebForms/blob/master/web-forms/Testing/screenshot-two.png)
 
-### Screenshot 3
+### Screenshot 3 - Requires email address value
 
 ![Screenshot 3](https://github.com/ArbaazPatwari/CO550-RP-WebForms/blob/master/web-forms/Testing/screenshot-three.png)
 
-### Screenshot 4
+### Screenshot 4 - Email address requires proper formatting
 
 ![Screenshot 4](https://github.com/ArbaazPatwari/CO550-RP-WebForms/blob/master/web-forms/Testing/screenshot-four.png)
 
-### Screenshot 5
+### Screenshot 5 - Updated name upon form completion
 
 ![Screenshot 5](https://github.com/ArbaazPatwari/CO550-RP-WebForms/blob/master/web-forms/Testing/screenshot-five.png)
 
-### Screenshot 6
+### Screenshot 6 - Example 'Hello World' code
 
 Below is some Hello World test code from Unit 2 Slide
 
@@ -45,23 +45,23 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 Task 2 features - Razor Pages code accepts a decimal number for Pounds in the input field and converts it to a Euro value using a hard-coded exchange rate. It is accurate to 2 decimal places, and can return nothing if the input entered is blank. 
 
-### Screenshot 1
+### Screenshot 1 - Created Currency Convertor program
 
 ![Screenshot 1](https://github.com/ArbaazPatwari/CO550-RP-CurrencyConvertor/blob/master/currency-converter/Testing/screenshot-one.png)
 
-### Screenshot 2
+### Screenshot 2 - GBP value can be converted into a Euro value
 
 ![Screenshot 2](https://github.com/ArbaazPatwari/CO550-RP-CurrencyConvertor/blob/master/currency-converter/Testing/screenshot-two.png)
 
-### Screenshot 3
+### Screenshot 3 - Null value is ignored
 
 ![Screenshot 3](https://github.com/ArbaazPatwari/CO550-RP-CurrencyConvertor/blob/master/currency-converter/Testing/screenshot-three.png)
 
-### Screenshot 4
+### Screenshot 4 - Accuracy to two decimal places
 
 ![Screenshot 4](https://github.com/ArbaazPatwari/CO550-RP-CurrencyConvertor/blob/master/currency-converter/Testing/screenshot-four.png)
 
-### Screenshot 5
+### Screenshot 5 - Input field also updates along with output
 
 ![Screenshot 5](https://github.com/ArbaazPatwari/CO550-RP-CurrencyConvertor/blob/master/currency-converter/Testing/screenshot-five.png)
 
