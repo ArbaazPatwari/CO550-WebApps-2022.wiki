@@ -91,7 +91,7 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[Link to Repository with Razor Pages Contoso code](https://github.com/ArbaazPatwari/CO550-RP-Contoso-P1)
+[Link to Repository with Razor Pages Contoso code](https://github.com/ArbaazPatwari/CO550-RP-Contoso)
 
 Task 3 features - A functioning web app with a model that has been scaffolded, and contains a seeded database
 
