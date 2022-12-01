@@ -131,8 +131,23 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Link to Repository with MVC Contoso code](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P1)
+
+### Screenshot 1 - Set up Core web app
+
+![Screenshot 1](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P1/blob/master/ASP_MVC_Contoso/Testing/screenshot-one.png)
+
+### Screenshot 2 - Configured a model
+
+![Screenshot 2](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P1/blob/master/ASP_MVC_Contoso/Testing/screenshot-two.png)
+
+### Screenshot 3 - Scaffolded the model
+
+![Screenshot 3](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P1/blob/master/ASP_MVC_Contoso/Testing/screenshot-three.png)
+
+### Screenshot 4 - Initialised and seeded the database
+
+![Screenshot 4](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P1/blob/master/ASP_MVC_Contoso/Testing/screenshot-four.png)
 
 ## Question 5 (1 mark)
 
