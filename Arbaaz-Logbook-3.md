@@ -58,19 +58,19 @@ Screenshot your code and working UI where appropriate
 
 Task 2 features - An MVC web app that has a model that is scaffolded, and has three movies added to it.
 
-### Screenshot 1
+### Screenshot 1 - Created MVC web app
 
 ![Screenshot 1](https://github.com/ArbaazPatwari/CO550-MVC-Movies/blob/master/MvcMovie/Testing/screenshot-one.png)
 
-### Screenshot 2
+### Screenshot 2 - Added a model
 
 ![Screenshot 2](https://github.com/ArbaazPatwari/CO550-MVC-Movies/blob/master/MvcMovie/Testing/screenshot-two.png)
 
-### Screenshot 3
+### Screenshot 3 - Scaffolded the model
 
 ![Screenshot 3](https://github.com/ArbaazPatwari/CO550-MVC-Movies/blob/master/MvcMovie/Testing/screenshot-three.png)
 
-### Screenshot 4
+### Screenshot 4 - Added my 3 favourite movies
 
 ![Screenshot 4](https://github.com/ArbaazPatwari/CO550-MVC-Movies/blob/master/MvcMovie/Testing/screenshot-four.png)
 
