@@ -91,8 +91,29 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[Link to Repository with Razor Pages Contoso code](https://github.com/ArbaazPatwari/CO550-RP-Contoso-P1)
+
+Task 3 features - A functioning web app with a model that has been scaffolded, and contains a seeded database
+
+### Screenshot 1 - Setup Core Web App
+
+![Screenshot 1](https://github.com/ArbaazPatwari/CO550-RP-Contoso-P1/blob/master/ASP_Razor_Contoso/Testing/screenshot-one.png)
+
+### Screenshot 2 - Configured a model
+
+![Screenshot 2](https://github.com/ArbaazPatwari/CO550-RP-Contoso-P1/blob/master/ASP_Razor_Contoso/Testing/screenshot-two.png)
+
+### Screenshot 3 - Scaffolded the model
+
+![Screenshot 3](https://github.com/ArbaazPatwari/CO550-RP-Contoso-P1/blob/master/ASP_Razor_Contoso/Testing/screenshot-three.png)
+
+### Screenshot 4 - Initialised a database
+
+![Screenshot 4](https://github.com/ArbaazPatwari/CO550-RP-Contoso-P1/blob/master/ASP_Razor_Contoso/Testing/screenshot-four.png)
+
+### Screenshot 5 - Seeded the database
+
+![Screenshot 5](https://github.com/ArbaazPatwari/CO550-RP-Contoso-P1/blob/master/ASP_Razor_Contoso/Testing/screenshot-five.png)
 
 ## Task 4 MVC Contoso (10 marks)
 
