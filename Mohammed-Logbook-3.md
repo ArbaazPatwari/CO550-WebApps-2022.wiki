@@ -95,7 +95,9 @@ Explain one benefit of using the Entity Framework (EF) approach instead of direc
 ## Question 6 (6 marks)
 
 Research the following concepts and explain in your own words what they are and how they differ from each other 
-- Database First
+- Database First:
+Data sharing is made simpler while protecting security and database structure using Database First, which reduces duplicate data while letting you manage differences. Entity framework, which is used in the database-first design, produces the class that acts as the interface between the controller and the database.
+
 - Model First
 - Code First
 
