@@ -81,8 +81,10 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[[ContosoMVC](https://github.com/Loqman786/ContosoMVC)]
+![Screenshot 1](https://github.com/Loqman786/ContosoMVC/blob/main/screenshots/Screenshot%201.jpg)
+![Screenshot 3](https://github.com/Loqman786/ContosoMVC/blob/main/screenshots/Screenshot%203.jpg)
+![Screenshot 2](https://github.com/Loqman786/ContosoMVC/blob/main/screenshots/Screenshot%202.jpg)
 
 ## Question 5 (1 mark)
 
