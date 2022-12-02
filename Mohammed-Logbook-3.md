@@ -37,7 +37,8 @@ Provide suitable evidence in the form of screenshots that you have:
 Screenshot your code and working UI where appropriate
 
 [[MVCMovies](https://github.com/Loqman786/MVCMovies)]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+![Screenshot 3](https://github.com/Loqman786/MVCMovies/blob/main/Screenshots/Screenshot%203.jpg)
+![Screenshot 3](https://github.com/Loqman786/MVCMovies/blob/main/Screenshots/Screenshot%203.jpg)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
