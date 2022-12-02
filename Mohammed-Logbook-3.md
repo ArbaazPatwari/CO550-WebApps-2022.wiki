@@ -100,7 +100,7 @@ Data sharing is made simpler while protecting security and database structure us
 
 - Model First: This approach is usually used in projects where the database hasn't yet been created because it allows you to see the connections between all of the models and entities before the database has even been made. It begins by creating the models and then designs the database models based on the object models.
 
-- Code First
+- Code First: Coding focuses on what the consumer needs and develops a system around whatever the consumer wants. This can be one of the best models to use because it is faster than the other initiatives and concentrates on whatever is needed while allowing the coder to focus on the work at hand without having to worry about anything else.
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
