@@ -110,4 +110,4 @@ Data sharing is made simpler while protecting security and database structure us
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[I believe you have to use the model first]
+[Model first]
