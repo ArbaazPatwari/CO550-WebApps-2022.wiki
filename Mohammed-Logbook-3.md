@@ -17,7 +17,7 @@ Screenshot your code and working UI where appropriate
 
 [[RazerMovies20](https://github.com/Loqman786/RazerMovies20)]
 
-[[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME](https://github.com/Loqman786/RazerMovies20/blob/master/Screenshots/task%201%20screenshot.jpg)]
+[[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]!https://github.com/Loqman786/RazerMovies20/blob/master/Screenshots/task%201%20screenshot.jpg)]
 
  
 ## Task 2 MVC Movies (8 Marks)
