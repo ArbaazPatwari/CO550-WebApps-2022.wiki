@@ -97,23 +97,23 @@ Task 3 features - A functioning web app with a model that has been scaffolded, a
 
 ### Screenshot 1 - Set up Core web app
 
-![Screenshot 1](https://github.com/ArbaazPatwari/CO550-RP-Contoso-P1/blob/master/ASP_Razor_Contoso/Testing/screenshot-one.png)
+![Screenshot 1](https://github.com/ArbaazPatwari/CO550-RP-Contoso/blob/master/ASP_Razor_Contoso/Testing/screenshot-one.png)
 
 ### Screenshot 2 - Configured a model
 
-![Screenshot 2](https://github.com/ArbaazPatwari/CO550-RP-Contoso-P1/blob/master/ASP_Razor_Contoso/Testing/screenshot-two.png)
+![Screenshot 2](https://github.com/ArbaazPatwari/CO550-RP-Contoso/blob/master/ASP_Razor_Contoso/Testing/screenshot-two.png)
 
 ### Screenshot 3 - Scaffolded the model
 
-![Screenshot 3](https://github.com/ArbaazPatwari/CO550-RP-Contoso-P1/blob/master/ASP_Razor_Contoso/Testing/screenshot-three.png)
+![Screenshot 3](https://github.com/ArbaazPatwari/CO550-RP-Contoso/blob/master/ASP_Razor_Contoso/Testing/screenshot-three.png)
 
 ### Screenshot 4 - Initialised a database
 
-![Screenshot 4](https://github.com/ArbaazPatwari/CO550-RP-Contoso-P1/blob/master/ASP_Razor_Contoso/Testing/screenshot-four.png)
+![Screenshot 4](https://github.com/ArbaazPatwari/CO550-RP-Contoso/blob/master/ASP_Razor_Contoso/Testing/screenshot-four.png)
 
 ### Screenshot 5 - Seeded the database
 
-![Screenshot 5](https://github.com/ArbaazPatwari/CO550-RP-Contoso-P1/blob/master/ASP_Razor_Contoso/Testing/screenshot-five.png)
+![Screenshot 5](https://github.com/ArbaazPatwari/CO550-RP-Contoso/blob/master/ASP_Razor_Contoso/Testing/screenshot-five.png)
 
 ## Task 4 MVC Contoso (10 marks)
 
