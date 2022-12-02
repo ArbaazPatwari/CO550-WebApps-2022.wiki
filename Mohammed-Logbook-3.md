@@ -38,7 +38,9 @@ Screenshot your code and working UI where appropriate
 
 [[MVCMovies](https://github.com/Loqman786/MVCMovies)]
 ![Screenshot 3](https://github.com/Loqman786/MVCMovies/blob/main/Screenshots/Screenshot%203.jpg)
-![Screenshot 3](https://github.com/Loqman786/MVCMovies/blob/main/Screenshots/Screenshot%203.jpg)
+![Screenshot 4](https://github.com/Loqman786/MVCMovies/blob/main/Screenshots/Screenshot%204.jpg)
+![Screenshot 5](https://github.com/Loqman786/MVCMovies/blob/main/Screenshots/Screenshot%205.jpg)
+![Screenshot 1](https://github.com/Loqman786/MVCMovies/blob/main/Screenshots/Screenshot%201.jpg)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
