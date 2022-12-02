@@ -98,7 +98,8 @@ Research the following concepts and explain in your own words what they are and 
 - Database First:
 Data sharing is made simpler while protecting security and database structure using Database First, which reduces duplicate data while letting you manage differences. Entity framework, which is used in the database-first design, produces the class that acts as the interface between the controller and the database.
 
-- Model First
+- Model First: This approach is usually used in projects where the database hasn't yet been created because it allows you to see the connections between all of the models and entities before the database has even been made. It begins by creating the models and then designs the database models based on the object models.
+
 - Code First
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
