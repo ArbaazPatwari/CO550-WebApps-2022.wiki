@@ -58,8 +58,12 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[[RazerPagesContoso](https://github.com/Loqman786/ContosoUniversityRazer)]
+![Screenshot 1](https://github.com/Loqman786/ContosoUniversityRazer/blob/master/screenshots/Screenshot%201.jpg)
+![Screenshot 2](https://github.com/Loqman786/ContosoUniversityRazer/blob/master/screenshots/Screenshot%202.jpg)
+![Screenshot 3](https://github.com/Loqman786/ContosoUniversityRazer/blob/master/screenshots/Screenshot%203.jpg)
+![Screenshot 4](https://github.com/Loqman786/ContosoUniversityRazer/blob/master/screenshots/Screenshot%204.jpg)
+![Screenshot 5](https://github.com/Loqman786/ContosoUniversityRazer/blob/master/screenshots/screenshot%205.jpg)
 
 ## Task 4 MVC Contoso (10 marks)
 
