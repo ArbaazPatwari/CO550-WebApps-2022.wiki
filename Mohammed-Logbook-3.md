@@ -18,8 +18,10 @@ Screenshot your code and working UI where appropriate
 [[RazerMovies20](https://github.com/Loqman786/RazerMovies20)]
 
 ![Screenshot 1](https://github.com/Loqman786/RazerMovies20/blob/master/Screenshots/task%201%20screenshot.jpg)
+![Screenshot 2](https://github.com/Loqman786/RazerMovies20/blob/master/Screenshots/Screenshot%202.jpg)
+![Screenshot 3](https://github.com/Loqman786/RazerMovies20/blob/master/Screenshots/Screenshot%203.jpg)
+![Screenshot 4](https://github.com/Loqman786/RazerMovies20/blob/master/Screenshots/Screenshot%204.jpg)
 
- 
 ## Task 2 MVC Movies (8 Marks)
 
 Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
