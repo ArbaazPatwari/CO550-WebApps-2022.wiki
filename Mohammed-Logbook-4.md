@@ -34,7 +34,9 @@ Provide evidence for the following in the form of screenshots:
 
 [[Logbook4](https://github.com/Loqman786/LogBook4)] 
 ![Screenshot 1](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Screenshots/1.jpg)
-![Screenshot 1](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Screenshots/1.jpg)
+![Screenshot 2](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Screenshots/4.jpg)
+![Screenshot 3](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Screenshots/6.jpg)
+![Screenshot 4](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Screenshots/8.jpg)
 
 ## Task 5 (20 marks) – Tutorial Work
 
