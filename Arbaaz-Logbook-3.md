@@ -133,6 +133,8 @@ Screenshot your code and working UI where appropriate
 
 [Link to Repository with MVC Contoso code](https://github.com/ArbaazPatwari/CO550-MVC-Contoso)
 
+ Task 4 features - A functioning web app with a model that has been scaffolded, and contains a seeded database
+
 ### Screenshot 1 - Set up Core web app
 
 ![Screenshot 1](https://github.com/ArbaazPatwari/CO550-MVC-Contoso/blob/master/ASP_MVC_Contoso/Testing/screenshot-one.png)
