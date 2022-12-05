@@ -35,7 +35,7 @@ The products listed must be unique to yourself
 
 [Link to Repository with Blazor Server code](https://github.com/ArbaazPatwari/CO550-Blazor-Shopping)
 
-Task 2 features - A Blazor Server web app with models, services (including a product and cart service), components, and item quantity and cost tracking in the shopping cart. The app can add products to the shopping cart, increase and decrease each quantity and remove a product item entirely while cumulative costs and total sum are calculated. The app cannot display the number of items in the shopping cart up to date (like after removing a product).
+Task 2 features - A Blazor Server web app with models, services (including a product and cart service), components, and item quantity and cost tracking in the shopping cart. The app can add products to the shopping cart, increase and decrease each quantity and remove a product item entirely while cumulative costs and total amount are calculated. The app cannot display the number of items in the shopping cart up to date (like after removing a product).
 
 ### Screenshot 1 - Blazor files like models, services, components
 
