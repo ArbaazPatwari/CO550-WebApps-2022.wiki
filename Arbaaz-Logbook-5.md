@@ -29,8 +29,22 @@ You may use Products the same as those used in your team project.
 7. A Shopping Item Razor Component
 8. Increase/Decrease the quantities of a Shopping Cart Item
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOTS HERE]
-
 The products listed must be unique to yourself
 1. Product List Screen Shot
 2. Shopping Cart Screen Shot
+
+[Link to Repository with Blazor Server code](https://github.com/ArbaazPatwari/CO550-Blazor-Shopping)
+
+Task 2 features - A Blazor Server web app with models, services (including a product and cart service), components, and item quantity and cost tracking in the shopping cart. The app cannot display the number of items in the shopping cart up to date.
+
+### Screenshot 1 - Blazor files like models, services, components
+
+![Screenshot 1](https://github.com/ArbaazPatwari/CO550-Blazor-Shopping/blob/master/BlazorServerApp/Testing/screenshot-one.png)
+
+### Screenshot 2 - Product page view
+
+![Screenshot 2](https://github.com/ArbaazPatwari/CO550-Blazor-Shopping/blob/master/BlazorServerApp/Testing/screenshot-two.png)
+
+### Screenshot 3 - Shopping cart view
+
+![Screenshot 3](https://github.com/ArbaazPatwari/CO550-Blazor-Shopping/blob/master/BlazorServerApp/Testing/screenshot-three.png)
