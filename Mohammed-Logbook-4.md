@@ -3,7 +3,7 @@
  
 Research and explain what ASP.NET Scaffolding is and why it is useful
 
-[INSERT ANSWER HERE]
+[A code generation framework for ASP.NET Web applications is called ASP.NET Scaffolding. Code generators are already installed in Visual Studio for MVC and Web API applications. When you wish to quickly add code that interacts with data models, you add scaffolding to your project.]
 
 ## Task 2 (8 marks) – Showing Related Data
 
