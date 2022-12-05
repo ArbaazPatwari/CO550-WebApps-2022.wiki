@@ -23,7 +23,7 @@ their enrolled course details on the one page/view
 
 ## Question 3 (4 marks) Overposting
 
-Explain what over posting is and how to protect against it.
+[Over posting, also referred to as bulk assigning, is a kind of attack that targets websites where prototype statements are used to change the Request message. It is a kind of injector that allows harmful actors to use the model of a web application with unexpected data. For example, this may give them illegal access to the site's functions. There are different types of strategies and ways to defend against this attack.]
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
