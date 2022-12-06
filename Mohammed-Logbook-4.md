@@ -67,7 +67,8 @@ Migrations:
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
 
-[![Screenshot 1](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Task%205%20screenshots/1.jpg)
+![Screenshot 1](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Task%205%20screenshots/1.jpg)
 ![Screenshot 2](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Task%205%20screenshots/3.jpg)
 ![Screenshot 3](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Task%205%20screenshots/5.jpg)
 ![Screenshot 4](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Task%205%20screenshots/8.jpg)
+![Screenshot 5](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Task%205%20screenshots/1.jpg)
