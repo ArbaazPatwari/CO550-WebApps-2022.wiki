@@ -56,6 +56,7 @@ Migrations:
 -	Initial migration successfully created
 
 ![Screenshot 1](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Task%205%20screenshots/6.jpg)
+![Screenshot 2](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Task%205%20screenshots/7.jpg)
 
 [Complex Data Models Part 5:](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/complex-data-model?view=aspnetcore-6.0&tabs=visual-studio)      
 -	Demonstrate the addition of data annotations on the model
