@@ -72,3 +72,4 @@ Migrations:
 ![Screenshot 3](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Task%205%20screenshots/5.jpg)
 ![Screenshot 4](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Task%205%20screenshots/8.jpg)
 ![Screenshot 5](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Task%205%20screenshots/4.jpg)
+![Screenshot 6](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Task%205%20screenshots/9.jpg)
