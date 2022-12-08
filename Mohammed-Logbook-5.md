@@ -17,6 +17,7 @@ You may use Products the same as those used in your team project.
 2. A Product Service
 ![Screenshot](https://github.com/Loqman786/Logbook5/blob/main/BlazorApp/Screenshots/Productservice.jpg)
 3. A Product List Razor Component
+![Screenshot](https://github.com/Loqman786/Logbook5/blob/main/BlazorApp/Screenshots/ProductListCode.jpg)
 4. A Product View Razor Component
 5. A Shopping Cart Service
 6. A Shopping Cart List Razor Component
