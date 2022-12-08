@@ -25,4 +25,6 @@ You may use Products the same as those used in your team project.
 
 The products listed must be unique to yourself
 1. Product List Screen Shot
+![Screenshot](https://github.com/Loqman786/Logbook5/blob/main/BlazorApp/Screenshots/ProductList.jpg)
+
 2. Shopping Cart Screen Shot
