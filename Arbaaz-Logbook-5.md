@@ -48,3 +48,7 @@ Task 2 features - A Blazor Server web app with models, services (including a pro
 ### Screenshot 3 - Shopping cart view
 
 ![Screenshot 3](https://github.com/ArbaazPatwari/CO550-Blazor-Shopping/blob/master/BlazorServerApp/Testing/screenshot-three.png)
+
+## Screenshot 4 - Updated shopping cart view
+
+![Screenshot 4](https://github.com/ArbaazPatwari/CO550-Blazor-Shopping/blob/master/BlazorServerApp/Testing/screenshot-four.png)
