@@ -36,7 +36,7 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[[Logbook4](https://github.com/Loqman786/LogBook4)] 
+[[ContosoMVC](https://github.com/Loqman786/ContosoMVC)] 
 ![Screenshot 1](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Screenshots/1.jpg)
 ![Screenshot 2](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Screenshots/4.jpg)
 ![Screenshot 3](https://github.com/Loqman786/LogBook4/blob/master/ContosoUniversityRazer/Screenshots/6.jpg)
