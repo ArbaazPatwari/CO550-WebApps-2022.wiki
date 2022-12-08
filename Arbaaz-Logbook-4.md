@@ -19,7 +19,15 @@ Research and explain what ASP.NET Scaffolding is and why it is useful
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+[Link to Repository with MVC code part 2](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2)
+
+Task 2 features - I could not get the app to display course and grade information after testing it in multiple repositories. Sometimes the code failed to run. I kept getting database errors and values which could not be found in the Student and Course Models with the Students Controller. 
+
+![Screenshot one](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-one.png)
+
+![Screenshot two](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-two.png)
+
+![Screenshot three](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-three.png)
 
 ## Question 3 (4 marks) Overposting
 
