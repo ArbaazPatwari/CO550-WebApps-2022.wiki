@@ -28,4 +28,4 @@ The products listed must be unique to yourself
 ![Screenshot](https://github.com/Loqman786/Logbook5/blob/main/BlazorApp/Screenshots/ProductList.jpg)
 
 2. Shopping Cart Screen Shot
-(![Screenshot](https://github.com/Loqman786/Logbook5/blob/main/BlazorApp/Screenshots/ProductList.jpg)
+![Screenshot](https://github.com/Loqman786/Logbook5/blob/main/BlazorApp/Screenshots/ProductList.jpg)
