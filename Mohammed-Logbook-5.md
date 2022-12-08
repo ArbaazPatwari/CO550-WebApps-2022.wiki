@@ -13,6 +13,7 @@ Create a new Blazor Server project and add the following features.
 You may use Products the same as those used in your team project.
 
 1. A Product Model
+![Screenshot](https://github.com/Loqman786/Logbook5/blob/main/BlazorApp/Screenshots/ProductModel.jpg)
 2. A Product Service
 3. A Product List Razor Component
 4. A Product View Razor Component
