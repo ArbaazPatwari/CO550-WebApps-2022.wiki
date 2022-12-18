@@ -58,19 +58,19 @@ Provide evidence for the following in the form of screenshots:
 
 [Link to Repository with MVC code part 2](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2)
 
-### Screenshot - Sorting students
+### Sort, filter - Sorting students
 
 ![Screenshot five](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-five.png)
 
-### Screenshot - Search and filtering students
+### Sort, filter - Search and filtering students
 
 ![Screenshot Six](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-six.png)
 
-### Screenshot - Paging the student results
+### Sort, filter - Paging the student results
 
 ![Screenshot Seven](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-seven.png)
 
-### Screenshot - Student statistics page
+### Sort, filter - Student statistics page
 
 ![Screenshot Eight](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-eight.png)
 
