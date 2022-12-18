@@ -29,7 +29,9 @@ Task 2 features - I could not get the app to display course and grade informatio
 
 ![Screenshot three](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-three.png)
 
-(Update) After some assistance by a lecturer, it appears that there were a couple of errors that prevented the proper functioning of showing related data above. I had not defined CourseCode in
+(Update) After some assistance by a lecturer, it appears that there were a couple of errors that prevented the proper functioning of showing related data above. I had defined CourseCode in the Course model, along with Enrollments but not in the seeded data. The database initialiser had to be refactored to only fail if some courses, enrollments, were added. Checks in the initialiser had to be added to prevent the removal and creation of course, student, enrollment data every time the program was closed.
+
+![Screenshot four]() 
 
 ## Question 3 (4 marks) Overposting
 
