@@ -70,6 +70,10 @@ Provide evidence for the following in the form of screenshots:
 
 ![Screenshot Seven](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-seven.png)
 
+### Screenshot - Student statistics page
+
+![Screenshot Eight](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-eight.png)
+
 ## Task 5 (20 marks) – Tutorial Work
 
 [Complete the steps outlined on the ASP.NET Razor Pages tutorial – Part 4:](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/migrations?view=aspnetcore-6.0&tabs=visual-studio)
