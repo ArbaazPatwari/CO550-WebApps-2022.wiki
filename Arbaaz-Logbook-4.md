@@ -29,6 +29,8 @@ Task 2 features - I could not get the app to display course and grade informatio
 
 ![Screenshot three](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-three.png)
 
+(Update) After some assistance by a lecturer, it appears that there were a couple of errors that prevented the proper functioning of showing related data above. I had not defined CourseCode in
+
 ## Question 3 (4 marks) Overposting
 
 Explain what over posting is and how to protect against it.
