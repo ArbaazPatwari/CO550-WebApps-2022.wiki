@@ -91,6 +91,12 @@ Migrations:
 
 ![Screenshot Nine](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-nine.png)
 
+### Migrations - Initial Migration successfully created
+
+I was not able to create an initial migration via command prompt using the tutorial because it said an existing migration was using that command. I think that an initial migration is always created due to the initialise method in DbInitialiser.
+
+![Screenshot Ten](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-ten.png)
+
 [Complex Data Models Part 5:](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/complex-data-model?view=aspnetcore-6.0&tabs=visual-studio)      
 -	Demonstrate the addition of data annotations on the model
 -	Show that times are no longer visible on the Student listings for “Enrollment date”
