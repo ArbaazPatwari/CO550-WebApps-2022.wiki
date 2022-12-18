@@ -113,13 +113,14 @@ I was not able to create an initial migration via command prompt using the tutor
 
 ![Screenshot 12](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-twelve.png)
 
-### Complex data model - 
+### Complex data model - Character limit validation on names
 
-![]()
+I have an error where I cannot create a new student from this page, though. The character limit is set to 30, with a minimum of 2. The input fields for first name and surname also restrict the text to start with a capital letter using a regular expression.
+![Screenshot thirteen](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-thirteen.png)
 
-### Complex data model - 
+### Create and apply new database migration
 
-![]() 
+![Screenshot fourteen](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-fourteen.png) 
 
 ### Complex data model - 
 
