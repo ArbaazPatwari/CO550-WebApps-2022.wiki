@@ -60,8 +60,13 @@ Provide evidence for the following in the form of screenshots:
 
 ### Screenshot - Sorting Students
 
-[Screenshot five](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-five.png)
+![Screenshot five](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-five.png)
 
+### Screenshot - Filtering Students
+
+![Screenshot Six](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-six.png)
+
+### Screenshot -
 
 ## Task 5 (20 marks) – Tutorial Work
 
