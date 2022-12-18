@@ -23,15 +23,15 @@ their enrolled course details on the one page/view
 
 Task 2 features - I could not get the app to display course and grade information after testing it in multiple repositories. Sometimes the code failed to run. I kept getting database errors and values which could not be found in the Student and Course Models with the Students Controller. 
 
-![Screenshot one](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-one.png)
+![Screenshot One](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-one.png)
 
-![Screenshot two](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-two.png)
+![Screenshot Two](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-two.png)
 
-![Screenshot three](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-three.png)
+![Screenshot Three](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-three.png)
 
 (Update) After some assistance by a lecturer, it appears that there were a couple of errors that prevented the proper functioning of showing related data above. I had defined CourseCode in the Course model, along with Enrollments but not in the seeded data. The database initialiser had to be refactored to only fail if some courses, enrollments, were added. Checks in the initialiser had to be added to prevent the removal and creation of course, student, enrollment data every time the program was closed.
 
-![Screenshot four](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-four.png) 
+![Screenshot Four](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-four.png) 
 
 ## Question 3 (4 marks) Overposting
 
@@ -60,7 +60,7 @@ Provide evidence for the following in the form of screenshots:
 
 ### Sort, filter - Sorting students
 
-![Screenshot five](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-five.png)
+![Screenshot Five](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-five.png)
 
 ### Sort, filter - Search and filtering students
 
@@ -86,6 +86,10 @@ Provide evidence of the following in the form of screenshots:
 Migrations:
 -	Database successfully dropped
 -	Initial migration successfully created
+
+### Migrations - Database successfully dropped
+
+![Screenshot Nine](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-nine.png)
 
 [Complex Data Models Part 5:](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/complex-data-model?view=aspnetcore-6.0&tabs=visual-studio)      
 -	Demonstrate the addition of data annotations on the model
