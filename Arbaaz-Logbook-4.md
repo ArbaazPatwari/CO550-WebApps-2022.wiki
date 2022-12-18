@@ -91,7 +91,7 @@ Migrations:
 
 ![Screenshot Nine](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-nine.png)
 
-### Migrations - Initial Migration successfully created
+### Migrations - Initial migration successfully created
 
 I was not able to create an initial migration via command prompt using the tutorial because it said an existing migration was using that command. I think that an initial migration is always created due to the initialise method in DbInitialiser.
 
@@ -105,5 +105,27 @@ I was not able to create an initial migration via command prompt using the tutor
 -	Update existing entities and create all new entities specified in tutorial
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
+### Complex data model - Data Annotations
 
-[INSERT SCREENSHOTS FOR EACH POINT ABOVE]
+![Screenshot 11](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-eleven.png)
+
+### Complex data model - Times not visible for Enrollment Date
+
+![Screenshot 12](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-twelve.png)
+
+### Complex data model - 
+
+![]()
+
+### Complex data model - 
+
+![]() 
+
+### Complex data model - 
+
+![]()
+
+### Complex data model -
+
+![]()
+
