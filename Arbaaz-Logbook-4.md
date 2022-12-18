@@ -56,7 +56,12 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+[Link to Repository with MVC code part 2](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2)
+
+### Screenshot - Sorting Students
+
+[Screenshot five](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-five.png)
+
 
 ## Task 5 (20 marks) – Tutorial Work
 
