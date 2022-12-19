@@ -122,11 +122,10 @@ I have an error where I cannot create a new student from this page, though. The 
 
 ![Screenshot fourteen](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-fourteen.png) 
 
-### Complex data model - 
+### Complex data model - Error updating existing entities and creating new entities
 
-![]()
+I could not successfully add new entities specified in the tutorial because of errors in the DbInitialiser, I tried to format the classes similar to the previous Course, Enrollment, Student, but I kept getting a CS0103 error where object names for course and instructor were not existing in the current context. I then copied the style from the Microsoft Learn tutorial but had database errors trying to change my models and classes.
+![Screenshot Fifteen](https://github.com/ArbaazPatwari/CO550-MVC-Contoso-P2/blob/master/ASP_MVC_Contoso/Testing/screenshot-fifteen.png)
 
-### Complex data model -
 
-![]()
 
